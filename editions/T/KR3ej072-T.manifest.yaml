@@ -1,0 +1,22 @@
+canonical_identifier: bkk:krp/KR3ej072/T/v1
+canonical_location: https://kanripo.org/bkk/KR3ej072/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 保赤新書
+  identifiers:
+    krp: KR3ej072
+  tags:
+    kr-categories: KR3ej
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ej072.xml
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 1, filename: KR3ej072_001-T.yaml, hash: 'sha256:81e02a61a5359e182ba8ecb9596eeb8e82e4df306c402a67b0b2113994988a43'}
+table_of_contents: []
+hash: sha256:939171591c564a8f23dd9c45b65d3186356c17cb9f8440e56bcef5ab7a7bf0c2
